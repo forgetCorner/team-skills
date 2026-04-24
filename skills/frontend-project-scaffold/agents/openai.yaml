@@ -1,0 +1,7 @@
+interface:
+  display_name: "前端项目脚手架"
+  short_description: "初始化 Vue 3 项目技术栈、配置和目录的通用脚手架"
+  icon_small: "./assets/icon-flat-framework.png"
+  icon_large: "./assets/icon-flat-framework.png"
+  brand_color: "#2F8F65"
+  default_prompt: "Use $frontend-project-scaffold to scaffold a Vue 3 frontend project with TypeScript, Router, Pinia, Element Plus, Tailwind CSS, Sass, Axios, ECharts, and a standard directory structure."
